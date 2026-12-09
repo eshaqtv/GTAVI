@@ -1,0 +1,264 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Theft Auto VI PS5</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com">
+
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #0b0d13;
+    color: #ffffff;
+    min-height: 100vh;
+  }
+
+  /* =========================================
+     هنا تضع رابط صورة الغلاف الخاص بالصفحة
+  ========================================= */
+  .page-cover {
+    position: relative;
+    width: 100%;
+    height: 420px; /* ارتفاع غلاف الصفحة */
+    background-image: url('https://i.ibb.co/DgLQ200j/image.png');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+  }
+
+  /* طبقة تظليل وتدرج لدمج الغلاف مع الصفحة بنعومة */
+  .page-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(11, 13, 19, 0.2) 0%,
+      rgba(11, 13, 19, 0.75) 70%,
+      #0b0d13 100%
+    );
+  }
+
+  /* حاوية المحتوى التي ترتفع فوق الغلاف */
+  .main-container {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    margin: -180px auto 50px; /* تداخل أنيق فوق الغلاف */
+    padding: 0 20px;
+  }
+
+  .download-card {
+    background: rgba(20, 24, 36, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 22px;
+    padding: 32px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+  }
+
+  .game-title-area {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: rgba(108, 92, 231, 0.2);
+    color: #a29bfe;
+    border: 1px solid rgba(108, 92, 231, 0.4);
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .game-title-area h1 {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 8px;
+    color: #fff;
+  }
+
+  .game-specs {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    font-size: 14px;
+    color: #9aa1b9;
+  }
+
+  .game-specs span i {
+    color: #00cec9;
+    margin-left: 5px;
+  }
+
+  /* الأزرار الاحترافية */
+  .buttons-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .dl-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 22px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #fff;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .btn-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .btn-details strong {
+    display: block;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .btn-details span {
+    font-size: 13px;
+    opacity: 0.85;
+  }
+
+  .size-pill {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 6px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  /* ألوان الأزرار */
+  .btn-game {
+    background: linear-gradient(135deg, #00b894, #00896f);
+    box-shadow: 0 8px 25px rgba(0, 184, 148, 0.25);
+  }
+  .btn-game:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 184, 148, 0.4);
+  }
+
+  .btn-update {
+    background: linear-gradient(135deg, #0984e3, #0652dd);
+    box-shadow: 0 8px 25px rgba(9, 132, 227, 0.25);
+  }
+  .btn-update:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(9, 132, 227, 0.4);
+  }
+
+  .btn-arabic {
+    background: linear-gradient(135deg, #e17055, #d63031);
+    box-shadow: 0 8px 25px rgba(214, 48, 49, 0.25);
+  }
+  .btn-arabic:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(214, 48, 49, 0.4);
+  }
+</style>
+</head>
+<body>
+
+  <!-- غلاف الصفحة -->
+  <div class="page-cover"></div>
+
+  <!-- بطاقة التحميل -->
+  <div class="main-container">
+    <div class="download-card">
+      <div class="game-title-area">
+        <span class="badge"> <span class="version-tag"> <a href="https://eshaqtv.github.io/games" target="_blank">بلي ستيشن العراق</a> </span>
+  </div></span>
+        <h1>Grand Theft Auto VI</h1>
+        <div class="game-specs">
+          <span><i class="fas fa-desktop"></i> PS5  </span>
+          <span><i class="fas fa-code-branch"></i> FW4.xx  تدعم</span>
+        </div>
+      </div>
+
+      <div class="buttons-stack">
+        <!-- زر تحميل اللعبة -->
+        <a href="https://cuty.io/dcu5bQy" class="dl-btn btn-game" target="_blank">
+          <div class="btn-left">
+            <div class="icon-box"><i class="fas fa-download"></i></div>
+            <div class="btn-details">
+              <strong>تحميل اللعبة </strong>
+              <span> PKG / PPSA38500 </span>
+            </div>
+          </div>
+          <span class="size-pill">205 GB</span>
+        </a>
+
+        <!-- زر تحميل التحديث -->
+        <a href="https://cuty.io/uSVl8Nby4FFN
+" class="dl-btn btn-update" target="_blank">
+          <div class="btn-left">
+            <div class="icon-box"><i class="fas fa-sync-alt"></i></div>
+            <div class="btn-details">
+              <strong>تحميل الباكبورت </strong>
+              <span> backport-4xx-10xx</span>
+            </div>
+          </div>
+          <span class="size-pill">63.4 MB</span>
+        </a>
+
+        <!-- زر تحميل التعريب -->
+        <a href="https://cuty.io/BbT74a" class="dl-btn btn-arabic" target="_blank">
+          <div class="btn-left">
+            <div class="icon-box"><i class="fas fa-language"></i></div>
+            <div class="btn-details">
+              <strong>تحميل ملف التعريب</strong>
+              <span>ترجمة القوائم والحوارات بالكامل Arabic-Patch-v1.0.3</span>
+            </div>
+          </div>
+          <span class="size-pill">
+196.5 MB </span>
+        </a>
+        
+        <!--   التحميل -->
+        <a href="https://cuty.io/BbT74a" class="dl-btn btn-arabic" target="_blank">
+          <div class="btn-left">
+            <div class="icon-box"><i class="fas fa-language"></i></div>
+            <div class="btn-details">
+              <strong> فيديو طريقة التحميل </strong>
+              <span>YouTube</span>
+            </div>
+          </div>
+          <span class="size-pill">
+شاهد </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
